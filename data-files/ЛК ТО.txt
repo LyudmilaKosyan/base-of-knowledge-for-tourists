@@ -1,0 +1,537 @@
+ЛК ТО
+Pegas Touristik
+поиск тура
+
+https://agency.pegast.ru/
+
+список заявок
+
+https://agency.pegast.ru/MyAccount/Bookings
+
+монитор рейсов
+
+https://agency.pegast.ru/FlightAvailability
+
+как проверить фз
+
+В заявке
+
+
+
+
+стоимость трансфера
+
+https://agency.pegast.ru/
+
+Выбрать конкретную страну и развернуть вкладку "Трансфер"
+
+как направлять запрос
+
+Почта pegast@pegast.ru. Как это сделать - ссылка на статью письма с почты запрос
+
+Проверка срока действия загранпаспорта
+
+https://pegast.ru/agency/checkpassport
+
+Дополнение: Если уточняем условия корректировки, необходимо направлять в запросе строку из поиска.
+
+
+AnexTour (новый сайт)
+поиск тура
+
+https://agent.anextour.com/search/tour
+
+список заявок
+
+https://agent.anextour.com/orders
+
+монитор рейсов
+
+https://samo.anextour.com/default.php?page=freight_monitor
+
+как проверить фз
+
+В старом ЛК ТО в заявке. На регулярных рейсах - делаем запрос ТО
+
+стоимость трансфера
+
+https://agent.anextour.com/help/service/doplaty
+
+Выбрать конкретную страну и развернуть вкладку "Трансфер"
+
+как направлять запрос
+
+Через ФОС https://agent.anextour.com/feedback
+
+Дополнение: Если уточняем условия корректировки, необходимо направлять в запросе строку из поиска.
+
+
+AnexTour (старый сайт)
+поиск тура
+
+https://oldb2b.anextour.com/search
+
+список заявок
+
+https://searchtour.anextour.com/default.php?page=cl_refer&
+
+монитор рейсов
+
+https://samo.anextour.com/default.php?page=freight_monitor
+
+как проверить фз
+
+В заявке (ЕСЛИ РЕЙСЫ НЕ РЕГУЛЯРНЫЕ). На регулярных рейсах - делаем запрос ТО
+
+
+
+
+стоимость трансфера
+
+можно посмотреть на новом сайте
+
+как направлять запрос
+
+Через ФОС https://agent.anextour.com/feedback
+
+Дополнение: Если уточняем условия корректировки, необходимо направлять в запросе строку из поиска.
+
+
+FUN&SUN (TUI)
+поиск тура
+
+https://b2b.fstravel.com/search_tour?
+
+список заявок
+
+https://b2b.fstravel.com/default.php?page=cl_refer&
+
+монитор рейсов
+
+https://b2b.fstravel.com/freight_monitor?
+
+как проверить фз
+
+В заявке
+
+
+
+
+стоимость трансфера
+
+запрос
+
+как направлять запрос
+
+В заявке
+
+
+
+Дополнение: Если уточняем условия корректировки, необходимо направлять в запросе строку из поиска.
+
+
+Coral Travel
+поиск тура
+
+https://coralagency.ru/reservation/tourpackage/hotel
+
+список заявок
+
+https://coralagency.ru/reservation/search
+
+монитор рейсов
+
+https://coralagency.ru/information/flightmonitor
+
+как проверить фз
+
+В заявке
+
+
+
+
+стоимость трансфера https://agency.coral.ru/Pages/helpful-information/indtrfanddopservices
+
+Выбрать конкретную страну и скачать файл с ценами
+
+как направлять запрос
+
+Через ФОА https://agency.coral.ru/arf
+
+Дополнение: Если уточняем условия корректировки, необходимо направлять в запросе строку из поиска.
+
+
+Санмар
+поиск тура
+
+https://agency.sunmar.ru/reservation/tourpackage/hotel
+
+список заявок
+
+https://agency.sunmar.ru/reservation/search
+
+монитор рейсов
+
+https://agency.sunmar.ru/information/flightmonitor
+
+как проверить фз
+
+В заявке
+
+
+
+
+стоимость трансфера https://agency.sunmar.ru/Pages/helpful-information/indtrfanddopservices Выбрать конкретную страну и скачать файл с ценами
+
+как направлять запрос
+
+Через ФОА https://agency.sunmar.ru/arf
+
+Дополнение: Если уточняем условия корректировки, необходимо направлять в запросе строку из поиска.
+
+
+Tez Tour
+поиск тура
+
+https://plus.tez-tour.com/
+
+список заявок
+
+https://online.tez-tour.com/armmanager/workplace/section/orders/view
+
+монитор рейсов
+
+https://tourist.tez-tour.com/flight.html
+
+как проверить фз
+
+Через запрос
+
+стоимость трансфера
+
+https://www.tez-tour.com/forAgency.html
+
+Выбрать конкретную страну и скачать файл с ценами
+
+как направлять запрос
+
+Почта info@tez-tour.com, n.zhilkina@tez-tour.com Как это сделать - ссылка на статью письма с почты запрос
+
+Дополнение: Если уточняем условия корректировки, необходимо направлять в запросе строку из поиска.
+
+
+Biblio Globus
+поиск тура
+
+https://www.bgoperator.ru/price.shtml?flt=100410000050&flt2=100510000863
+
+список заявок
+
+https://www.bgoperator.ru/spis
+
+монитор рейсов
+
+Через поиск тура
+
+как проверить фз
+
+В заявке
+
+
+
+
+
+
+
+
+стоимость трансфера
+
+Необходимо зайти на страницу интересующей страны на сайте, кликнув по названию страны рядом с флагом.
+
+Слева от пункта "Курорт" на голубом фоне есть ссылка "Цены на индивидуальные трансферы".
+
+как направлять запрос
+
+В заявке
+
+
+
+Дополнение: Если нужно что-то скорректировать из параметров тура, условия можно посмотреть самостоятельно в заявке через изменение бронирования.
+
+
+NTK-Intourist
+поиск тура
+
+https://intourist.ru/search/
+
+список заявок
+
+https://intourist.ru/privateoffice/reservations
+
+монитор рейсов
+
+https://searchtour.intourist.ru/freight_monitor
+
+как проверить фз
+
+В заявке
+
+
+
+
+стоимость трансфера
+
+https://intourist.ru/rev_ntk.aspx?id=3598
+
+Информация указана по Турции; по другим направлениям уточнять цены в ЛК ТО либо по поиску тура
+
+как направлять запрос
+
+В заявке
+
+
+
+
+ICS Travel Group
+поиск тура
+
+https://www.icstrvl.ru/srch/index.html
+
+список заявок
+
+https://www.icstrvl.ru/book/index.html?_r=25221528.67002597851
+
+монитор рейсов
+
+https://online.icstrvl.ru/#!/search
+
+как проверить фз
+
+Через запрос
+
+стоимость трансфера
+
+https://www.icstrvl.ru/index.html
+
+Выбрать конкретную страну и развернуть вкладку "Дополнительные услуги"
+
+как направлять запрос
+
+В заявке
+
+
+
+
+One Touch
+поиск тура
+
+https://onetouch.travel/service/hotelframe#/
+
+список заявок
+
+https://onetouch.travel/service/lksamo/#/
+
+монитор рейсов
+
+https://b2b.onetouch.travel/freight_monitor?TOURTYPE=0&PROGRAMGROUPINC=0&PROGRAMINC=0&CHECKIN_BEG=20230602&NIGHTS_FROM=7&CHECKIN_END=20230604&NIGHTS_TILL=7&ADULT=2&CURRENCY=1&CHILD=0&TOWNS_ANY=1&TOWNS=&STARS_ANY=1&STARS=&hotelsearch=0&HOTELS_ANY=1&HOTELS=&MEALS_ANY=1&MEALS=&CHILD_IN_BED=0&FREIGHT=1&COMFORTABLE_SEATS=0&FILTER=1&MOMENT_CONFIRM=0&WITHOUT_PROMO=0
+
+как проверить фз
+
+Через запрос
+
+стоимость трансфера
+
+запрашиваем у ТО
+
+как направлять запрос
+
+В заявке
+
+
+
+
+Alean
+поиск тура
+
+https://www.alean.ru/agency/
+
+список заявок
+
+https://www.alean.ru/agency/cabinet/#!/orderbooks-last
+
+монитор рейсов
+
+Через поиск тура
+
+как проверить фз
+
+В заявке (через счет)
+
+
+
+
+стоимость трансфера
+
+https://www.alean.ru/page/advanced_services/
+
+Выбрать доступное направление/город
+
+как направлять запрос
+
+В заявке
+
+
+
+
+Русский Экспресс
+поиск тура
+
+https://book.r-express.ru/Extra/QuotedDynamic.aspx
+
+список заявок
+
+https://online.r-express.ru/cl_refer
+
+монитор рейсов
+
+Через поиск тура
+
+как проверить фз
+
+Через запрос
+
+стоимость трансфера
+
+запрашиваем у ТО
+
+как направлять запрос
+
+В заявке
+
+
+
+
+Пакс
+поиск тура
+
+https://newonline.paks.ru/search_tour
+
+список заявок
+
+https://newonline.paks.ru/cl_refer
+
+монитор рейсов
+
+https://newonline.paks.ru/freight_monitor
+
+как проверить фз
+
+Через запрос
+
+стоимость трансфера
+
+запрашиваем у ТО
+
+как направлять запрос
+
+В заявке
+
+
+
+
+Спейс Тревел
+поиск тура
+
+https://online.space-travel.ru/default.php?page=search_tour&
+
+список заявок
+
+https://online.space-travel.ru/cl_refer
+
+монитор рейсов
+
+Через поиск тура
+
+как проверить фз
+
+Через запрос
+
+стоимость трансфера
+
+запрашиваем у ТО
+
+как направлять запрос
+
+В заявке
+
+
+
+
+Лоти
+поиск тура
+
+https://online.loti.ru/search_tour
+
+список заявок
+
+https://online.loti.ru/default.php?page=check_confirm&
+
+монитор рейсов
+
+https://online.loti.ru/default.php?page=freight_time&
+
+как проверить фз
+
+Через запрос
+
+стоимость трансфера
+
+запрашиваем у ТО
+
+как направлять запрос
+
+В заявке
+
+
+
+
+Изи Тур
+поиск тура
+
+https://online.izi.tours/
+
+список заявок
+
+https://online.izi.tours/cl_refer
+
+монитор рейсов
+
+Через поиск тура
+
+как проверить фз
+
+Через запрос
+
+стоимость трансфера
+
+запрашиваем у ТО
+
+как направлять запрос
+
+В заявке
+
+ChinaTravel
+поиск тура https://newonline.chinatravel.ru/search_tour?
+список заявок https://newonline.chinatravel.ru/cl_refer?
+монитор рейсов https://newonline.chinatravel.ru/freight_monitor?
+как проверить фз Через запрос
+стоимость трансфера запрашиваем у ТО
+как направлять запрос В заявке
+
+Let's Fly
+поиск тура https://samo.sletat.ru/search_tour
+список заявок https://samo.sletat.ru/cl_refer
+монитор рейсов https://samo.sletat.ru/tickets
+как проверить фз Через запрос
+стоимость трансфера запрашиваем у ТО
+как направлять запрос В заявке

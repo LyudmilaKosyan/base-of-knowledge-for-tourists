@@ -1,0 +1,135 @@
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS
+      when: never
+    - if: $CI_COMMIT_BRANCH
+
+stages:
+  - lint
+  - ai-reviewer
+  - upload-ai-database
+  - upload-ai-database-support
+  - upload-ai-database-xtravel-b2b
+  - upload-ai-database-xtravel-b2c
+
+flake8:
+  stage: lint
+  before_script:
+    - python3 -m venv venv
+    - source venv/bin/activate
+    - pip install --upgrade pip
+    - pip install flake8
+  script:
+    - flake8 . --max-line-length=200 --exclude=venv,.git
+
+isort:
+  stage: lint
+  before_script:
+    - python3 -m venv venv
+    - source venv/bin/activate
+    - pip install --upgrade pip
+    - pip install isort
+  script:
+    - isort --check . --skip venv
+
+ai-reviewer:
+  stage: ai-reviewer
+  rules:
+    - if: $CI_PIPELINE_SOURCE == 'merge_request_event'
+  script:
+    - docker pull ${REGISTRY_URL}/ai-reviewer:master
+    - |
+      docker run \
+      --env GITLAB_TOKEN=${GITLAB_TOKEN} \
+      --env AI_API_KEY=${DEEPSEEK_KEY} \
+      --env OPENAI_API_KEY=${OPENAI_API_KEY} \
+      --env OPENAI_ORGANIZATION_ID=${OPENAI_ORGANIZATION_ID} \
+      --env OPENAI_PROJECT_ID=${OPENAI_PROJECT_ID} \
+      --env PROJECT_PROMPT="${PROJECT_PROMPT}" \
+      --rm ${REGISTRY_URL}/ai-reviewer:master \
+      npm run start ${CI_PROJECT_ID} ${CI_MERGE_REQUEST_IID}
+
+upload-ai-database:
+  stage: upload-ai-database
+  rules:
+    - if: $CI_COMMIT_BRANCH == "master"
+      changes:
+        - data-files/**/*
+  variables:
+    OPENAI_KEY: $OPENAI_KEY_AI_DATABASE
+    VECTOR_STORE_NAME_PREFIX: AiDatabase
+    PROJECT_ID: $OPENAI_PROJECT_AI_DATABASE
+    UPLOAD_PATH: data-files/*
+  script:
+    - docker build --tag ai-database:${CI_COMMIT_REF_SLUG} .
+    - |
+      docker run --rm \
+        --env OPENAI_KEY="$OPENAI_KEY" \
+        --env PROJECT_ID="$PROJECT_ID" \
+        --env VECTOR_STORE_NAME_PREFIX="$VECTOR_STORE_NAME_PREFIX" \
+        --env UPLOAD_PATH="$UPLOAD_PATH" \
+        ai-database:${CI_COMMIT_REF_SLUG}
+
+upload-ai-database-support:
+  stage: upload-ai-database-support
+  rules:
+    - if: $CI_COMMIT_BRANCH == "master"
+      changes:
+        - data-files-support/**/*
+  variables:
+    OPENAI_KEY: $OPENAI_KEY_AI_DATABASE
+    VECTOR_STORE_NAME_PREFIX: AiDatabaseSupport
+    PROJECT_ID: $OPENAI_PROJECT_AI_DATABASE
+    UPLOAD_PATH: data-files-support/*
+  script:
+    - docker build --tag ai-database:${CI_COMMIT_REF_SLUG} .
+    - |
+      docker run --rm \
+        --env OPENAI_KEY="$OPENAI_KEY" \
+        --env PROJECT_ID="$PROJECT_ID" \
+        --env VECTOR_STORE_NAME_PREFIX="$VECTOR_STORE_NAME_PREFIX" \
+        --env UPLOAD_PATH="$UPLOAD_PATH" \
+        ai-database:${CI_COMMIT_REF_SLUG}
+
+upload-ai-database-xtravel-b2b:
+  stage: upload-ai-database-xtravel-b2b
+  rules:
+    - if: $CI_COMMIT_BRANCH == "master"
+      changes:
+        - data-files-xtravel-B2B/**/*
+  variables:
+    OPENAI_KEY: $OPENAI_KEY_AI_DATABASE
+    VECTOR_STORE_NAME_PREFIX: AiDatabaseXtravelB2B
+    PROJECT_ID: $OPENAI_PROJECT_AI_DATABASE
+    UPLOAD_PATH: data-files-xtravel-B2B/*
+  script:
+    - docker build --tag ai-database:${CI_COMMIT_REF_SLUG} .
+    - |
+      docker run --rm \
+        --env OPENAI_KEY="$OPENAI_KEY" \
+        --env PROJECT_ID="$PROJECT_ID" \
+        --env VECTOR_STORE_NAME_PREFIX="$VECTOR_STORE_NAME_PREFIX" \
+        --env UPLOAD_PATH="$UPLOAD_PATH" \
+        ai-database:${CI_COMMIT_REF_SLUG}
+
+upload-ai-database-xtravel-b2c:
+  stage: upload-ai-database-xtravel-b2c
+  rules:
+    - if: $CI_COMMIT_BRANCH == "master"
+      changes:
+        - data-files-xtravel-B2C/**/*
+  variables:
+    OPENAI_KEY: $OPENAI_KEY_AI_DATABASE
+    VECTOR_STORE_NAME_PREFIX: AiDatabaseXtravelB2C
+    PROJECT_ID: $OPENAI_PROJECT_AI_DATABASE
+    UPLOAD_PATH: data-files-xtravel-B2C/*
+  script:
+    - docker build --tag ai-database:${CI_COMMIT_REF_SLUG} .
+    - |
+      docker run --rm \
+        --env OPENAI_KEY="$OPENAI_KEY" \
+        --env PROJECT_ID="$PROJECT_ID" \
+        --env VECTOR_STORE_NAME_PREFIX="$VECTOR_STORE_NAME_PREFIX" \
+        --env UPLOAD_PATH="$UPLOAD_PATH" \
+        ai-database:${CI_COMMIT_REF_SLUG}
